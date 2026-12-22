@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <!-- Google tag (gtag.js) + Cookie 同意バナー -->
+  <script src="/assets/consent.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>リリースノート — TaskChute Cloud Lite</title>
+  <meta name="description" content="タスク管理アプリ「TaskChute Cloud Lite」のリリースノートです。各バージョンの新機能・改善・修正を掲載しています。">
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+      line-height: 1.8;
+      color: #333;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 24px 16px 64px;
+    }
+    header {
+      margin-bottom: 32px;
+    }
+    .site-name {
+      font-weight: bold;
+      color: #333;
+      text-decoration: none;
+    }
+    h1 {
+      font-size: 1.5rem;
+      border-bottom: 2px solid #333;
+      padding-bottom: 8px;
+    }
+    h2 {
+      font-size: 1.15rem;
+      margin-top: 2em;
+      border-left: 4px solid #333;
+      padding-left: 8px;
+    }
+    h3 {
+      font-size: 1rem;
+      margin: 1.4em 0 0.4em;
+    }
+    h3 + ul {
+      margin-top: 0;
+    }
+    footer {
+      margin-top: 48px;
+      font-size: 0.85rem;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="site-name" href="/">TaskChute Cloud Lite</a>
+  </header>
+  <main>
+    <h1>リリースノート</h1>
+    <p class="lead">
+      タスク管理アプリ「TaskChute Cloud Lite」の各バージョンでの変更内容です。
+    </p>
+
+    <!--
+      新しいバージョンは、このコメントのすぐ下に <section> を1つ足す（新しいものが上）。
+      片方の OS だけに当てはまる項目は、先頭に「Android:」「iOS:」と書く。
+    -->
+
+    <section id="v1.1.0">
+      <h2>v1.1.0</h2>
+
+      <h3>新機能</h3>
+      <ul>
+        <li>ホーム画面ウィジェットを追加しました（Small / Medium の2サイズ）。実行中のタスクと次のタスクをホーム画面で確認でき、ウィジェットからタスクの開始・終了もできます。ログインや Plusプランへの加入がなくても使えます。</li>
+        <li>タスク一覧に、タスク名の検索を追加しました。表示中の日付のタスクを絞り込めます。</li>
+        <li>「シングルタスクモード」を追加しました。オンにすると、別のタスクを開始したときに実行中のタスクを自動で中断し、続きを未着手のタスクとして残します。</li>
+        <li>完了済みのタスクを右にスワイプして、同じタスクをもう一度開始できるようにしました。</li>
+      </ul>
+
+      <h3>改善</h3>
+      <ul>
+        <li>中断や複製で作られるタスクに、プロジェクト・タグ・モードを引き継ぐようにしました。</li>
+        <li>Android: 起動のたびに「アラームとリマインダー」の設定画面が開かないようにしました。許可は通知設定から行えます。</li>
+      </ul>
+
+      <h3>修正</h3>
+      <ul>
+        <li>開始済みのタスクに、開始予定時刻の通知が届く問題を修正しました。</li>
+      </ul>
+    </section>
+
+    <section id="v1.0.2">
+      <h2>v1.0.2</h2>
+
+      <h3>修正</h3>
+      <ul>
+        <li>特定の設定のルーチンがあると、TaskChute Cloud 2 との同期が止まる問題を修正しました。</li>
+        <li>同期の途中で一部の処理に失敗しても、同期全体が止まらないようにしました。</li>
+      </ul>
+    </section>
+
+    <section id="v1.0.1">
+      <h2>v1.0.1</h2>
+
+      <h3>改善</h3>
+      <ul>
+        <li>Plusプランに未加入の状態で TaskChute Cloud 2 のログイン項目をタップすると、Plusプランの案内を表示するようにしました。</li>
+        <li>タスクの削除確認を、画面下部のシートに変更しました。</li>
+        <li>同期に失敗したときの診断情報を、設定画面から取り出せるようにしました。</li>
+      </ul>
+
+      <h3>修正</h3>
+      <ul>
+        <li>コメントの編集で、添付の追加と削除が保存されない問題を修正しました。</li>
+        <li>タスクからルーチンを作ったとき、元のタスクとルーチンの関連付けが TaskChute Cloud 2 に反映されないことがある問題を修正しました。</li>
+        <li>App Store での対応言語の表示に日本語が出ない問題を修正しました。</li>
+      </ul>
+    </section>
+
+    <section id="v1.0.0">
+      <h2>v1.0.0</h2>
+      <ul>
+        <li>最初の公開版です。</li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <a href="/">TaskChute Cloud Lite</a> · <a href="/privacy/">プライバシーポリシー</a> · <a href="/support/">お問い合わせ</a><br>
+    &copy; 2026 <a href="https://zoelab.jp/">ZOELAB</a>
+  </footer>
+</body>
+</html>
